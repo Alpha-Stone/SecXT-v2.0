@@ -1,0 +1,35 @@
+2025-10-27T17:02:12.862+05:30  INFO 14688 --- [SecXT-v2.0] [main] c.f.S.SecurityServiceApplication         : Starting SecurityServiceApplication using Java 24.0.2 with PID 14688 (P:\IntelliJ\SecXT-v2.0\SecXT-v2.0\target\classes started by sande in P:\IntelliJ\SecXT-v2.0\SecXT-v2.0)
+2025-10-27T17:02:12.864+05:30 DEBUG 14688 --- [SecXT-v2.0] [main] c.f.S.SecurityServiceApplication         : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-10-27T17:02:12.865+05:30  INFO 14688 --- [SecXT-v2.0] [main] c.f.S.SecurityServiceApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-10-27T17:02:14.467+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-27T17:02:14.481+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-27T17:02:14.481+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-10-27T17:02:14.540+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-27T17:02:14.540+05:30  INFO 14688 --- [SecXT-v2.0] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1630 ms
+2025-10-27T17:02:15.784+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2025-10-27T17:02:15.813+05:30 DEBUG 14688 --- [SecXT-v2.0] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2025-10-27T17:02:15.937+05:30 DEBUG 14688 --- [SecXT-v2.0] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-10-27T17:02:16.307+05:30  INFO 14688 --- [SecXT-v2.0] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-27T17:02:16.317+05:30  INFO 14688 --- [SecXT-v2.0] [main] c.f.S.SecurityServiceApplication         : Started SecurityServiceApplication in 3.915 seconds (process running for 9.457)
+2025-10-27T17:04:32.867+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-27T17:04:32.868+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-27T17:04:32.871+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-27T17:04:32.917+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/register
+2025-10-27T17:04:32.936+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-10-27T17:04:32.950+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/register
+2025-10-27T17:04:33.687+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] c.f.SecXT_v20.Service.KeycloakService    : Role USER assigned to user 76088455-29be-49c6-9f12-2c486390e102
+2025-10-27T17:04:33.689+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] c.f.SecXT_v20.Service.KeycloakService    : User created successfully in Keycloak with ID: 76088455-29be-49c6-9f12-2c486390e102
+2025-10-27T17:04:34.687+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-3] c.f.SecXT_v20.Service.AuthService        : User registered successfully: user3
+2025-10-27T17:05:46.803+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2025-10-27T17:05:46.804+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-10-27T17:05:46.805+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+2025-10-27T17:05:46.983+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-5] c.f.SecXT_v20.Service.AuthService        : User logged in successfully: user3
+2025-10-27T17:08:12.597+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/refresh
+2025-10-27T17:08:12.599+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-10-27T17:08:12.600+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/refresh
+2025-10-27T17:10:00.518+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/logout
+2025-10-27T17:10:00.519+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-10-27T17:10:00.521+05:30 DEBUG 14688 --- [SecXT-v2.0] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/logout
+2025-10-27T17:10:00.541+05:30  INFO 14688 --- [SecXT-v2.0] [http-nio-8081-exec-1] c.f.SecXT_v20.Service.KeycloakService    : User logged out successfully
+2025-10-27T18:55:54.431+05:30  INFO 14688 --- [SecXT-v2.0] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-27T18:55:54.467+05:30  INFO 14688 --- [SecXT-v2.0] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete

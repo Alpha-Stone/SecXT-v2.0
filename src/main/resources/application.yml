@@ -1,0 +1,41 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: SecXT-v2.0
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8180/realms/FarmerMart_v2
+          jwk-set-uri: http://localhost:8180/realms/FarmerMart_v2/protocol/openid-connect/certs
+
+# User Management Service Configuration
+user-service:
+  base-url: http://localhost:8082
+
+keycloak:
+  auth-server-url: http://localhost:8180
+  realm: FarmerMart_v2
+  client-id: security-service-client
+  client-secret: M3FuMNvMLQQXEFANghz2swEsaCbQJYQ6
+#  admin-client-id: admin-cli
+#  admin-username: admin
+#  admin-password: admin
+
+logging:
+  file:
+    name: logs/FMSecXT.log
+  level:
+    root: INFO
+    com.farmMart: DEBUG
+    org.keycloak: DEBUG
+    org.springframework.security: DEBUG
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
